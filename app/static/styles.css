@@ -1,0 +1,351 @@
+:root {
+  --fir-blue: #005eb8;
+  --fir-blue-dark: #003a78;
+  --fir-night: #041223;
+  --fir-night-2: #071a31;
+  --fir-line: #0d2b4f;
+  --fir-orange: #ff7a1a;
+  --fir-magenta: #bf3fe9;
+  --fir-bg: #eaf1f8;
+  --fir-text: #1f3041;
+}
+
+body.fir-body {
+  font-family: "Public Sans", sans-serif;
+  color: var(--fir-text);
+  background: linear-gradient(180deg, #f6f9fc 0%, var(--fir-bg) 100%);
+  min-height: 100vh;
+}
+
+.fir-topbar {
+  background: linear-gradient(120deg, var(--fir-blue-dark), var(--fir-blue));
+}
+
+.fir-title {
+  color: #fff;
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 0.04em;
+  font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+}
+
+.menu-shell {
+  display: grid;
+  gap: 8px;
+}
+
+.menu-row {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(2, 24, 50, 0.16);
+}
+
+.menu-row-top {
+  grid-template-columns: minmax(240px, 1.1fr) minmax(420px, 2fr);
+  box-shadow: none;
+  gap: 10px;
+  border-radius: 0;
+}
+
+.season-block {
+  background: linear-gradient(180deg, #17263a, #111d2f);
+  border: 1px solid #214162;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+
+.menu-label {
+  display: block;
+  color: #c7d7ea;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.menu-select {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 1.03rem;
+  font-weight: 700;
+  padding: 0;
+}
+
+.menu-select:focus {
+  box-shadow: none;
+}
+
+.menu-strip {
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  background: linear-gradient(120deg, #004e9a, #0065c2);
+  border: 1px solid #0f4f93;
+}
+
+.menu-strip-view,
+.menu-strip-phase,
+.menu-strip-gironi {
+  grid-template-columns: 1fr;
+}
+
+.menu-strip-phase,
+.menu-strip-giornate,
+.menu-strip-gironi {
+  background: linear-gradient(120deg, var(--fir-night), var(--fir-night-2));
+  border: 1px solid var(--fir-line);
+}
+
+.menu-strip-view {
+  background: #3f4856;
+  border: 1px solid #556173;
+}
+
+.menu-status-row {
+  background: linear-gradient(120deg, #0d2039, #0a1730);
+  border: 1px solid #173d6a;
+  padding: 8px 12px;
+}
+
+.menu-tabs-scroll {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-height: 58px;
+}
+
+.menu-tabs-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-arrow {
+  border: 0;
+  background: transparent;
+  color: #d3e5ff;
+  width: 44px;
+  height: 100%;
+  font-size: 1.2rem;
+}
+
+.menu-arrow:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.menu-tab {
+  border: 0;
+  background: transparent;
+  color: #d3e4f9;
+  min-height: 58px;
+  padding: 0 22px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.08rem;
+  white-space: nowrap;
+  border-bottom: 3px solid transparent;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.menu-tab:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.menu-tab-campionato.active {
+  color: #fff;
+  background: var(--fir-magenta);
+}
+
+.menu-tab-view {
+  color: #cfd6df;
+  font-size: 1.15rem;
+}
+
+.menu-tab-view.active {
+  color: #f2f5fb;
+  border-bottom-color: #f1f4f9;
+}
+
+.menu-tab-phase.active,
+.menu-tab-giornata.active,
+.menu-tab-girone.active {
+  color: var(--fir-orange);
+  border-bottom-color: var(--fir-orange);
+}
+
+.content-shell {
+  margin-top: 8px;
+}
+
+.fir-surface-light {
+  border-radius: 12px;
+}
+
+.team-search-box {
+  border-top: 1px solid #d8e3f0;
+  padding-top: 12px;
+}
+
+.team-search-box .form-control {
+  border-color: #c8d8ea;
+}
+
+.team-search-box .form-control:focus {
+  border-color: #8db5df;
+  box-shadow: 0 0 0 0.2rem rgba(30, 109, 184, 0.15);
+}
+
+.team-search-result {
+  border-color: #d7e5f2;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+}
+
+.team-search-result .list-group-item {
+  background: transparent;
+}
+
+.classifica-card {
+  border-color: #d8e5f4;
+}
+
+.classifica-header {
+  background: #f4f8fd;
+  font-weight: 700;
+}
+
+.fir-table thead th {
+  color: #47617a;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.team-identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.team-logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid #d0dfef;
+  flex: 0 0 auto;
+}
+
+.team-logo-fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #204c74;
+  background: #deedf9;
+}
+
+.team-name {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.match-card {
+  border-color: #d8e5f4;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.match-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(0, 64, 128, 0.08);
+}
+
+.match-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.83rem;
+  color: #5d7285;
+}
+
+.match-body {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.match-teams {
+  display: grid;
+  gap: 8px;
+}
+
+.team-identity.compact .team-logo {
+  width: 26px;
+  height: 26px;
+}
+
+.team-identity.compact .team-name {
+  font-size: 0.92rem;
+}
+
+.match-score {
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 0.02em;
+  font-size: 2rem;
+  margin: 0;
+  line-height: 1;
+  color: var(--fir-blue-dark);
+  min-width: 64px;
+  text-align: right;
+}
+
+.match-meta {
+  color: #607589;
+  font-size: 0.82rem;
+}
+
+.empty {
+  color: #607589;
+  border: 1px dashed #cad9e8;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.btn-fir {
+  background: linear-gradient(120deg, var(--fir-orange), #f49a5f);
+  border: 0;
+  color: #fff;
+  font-weight: 700;
+}
+
+.btn-fir:hover {
+  background: linear-gradient(120deg, #e56f23, #f08f4c);
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  .menu-row-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-tab {
+    padding: 0 14px;
+    font-size: 0.96rem;
+  }
+
+  .match-body {
+    grid-template-columns: 1fr;
+  }
+
+  .match-score {
+    text-align: left;
+  }
+}
